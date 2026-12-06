@@ -1,16 +1,16 @@
 {
-  "version": "2.12.0",
+  "version": "2.13.0",
   "description": "Calabi client for development integration and mesh networking.",
   "homepage": "https://calabi.net",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://download.calabi.net/latest/calabi-windows-amd64.zip",
-      "hash": "c5bdd48689381855e15f1ce7bdf610cf94ab41f71279063166d202825121d327"
+      "hash": "4e294863d212dfc20c8f7dec20b503a171ab62cb75fc8783a27c7a22cee67bf9"
     },
     "arm64": {
       "url": "https://download.calabi.net/latest/calabi-windows-arm64.zip",
-      "hash": "031ac68ecdddde5d01c7ae314f550096fa57ab938cd57f6fa819826f7a4ed557"
+      "hash": "c84d33fc5fc447140e1a461a03f657f767a426579e9436834372593909135cfa"
     }
   },
   "bin": "calabi.exe"
